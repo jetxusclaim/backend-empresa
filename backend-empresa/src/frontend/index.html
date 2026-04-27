@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestión Empresa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Gestión de Empresa</h1>
+
+  
+  <div id="mensaje"></div>
+
+  
+  <div class="top-bar">
+    <select id="modulo">
+      <option value="empleados">Empleados</option>
+      <option value="departamentos">Departamentos</option>
+      <option value="cargos">Cargos</option>
+      <option value="proyectos">Proyectos</option>
+      <option value="asignaciones">Asignaciones</option>
+    </select>
+
+    <button onclick="cargar()">Cargar</button>
+  </div>
+
+  
+  <h2>Datos</h2>
+  <div id="lista"></div>
+
+  
+  <h2>Crear</h2>
+  <div id="form" class="card"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

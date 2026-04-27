@@ -1,0 +1,94 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+h2 {
+  margin-top: 30px;
+  color: #444;
+}
+
+/* 🔝 barra superior */
+.top-bar {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* inputs y botones */
+select, button, input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+/* 📦 tarjetas */
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* acciones */
+.actions {
+  margin-top: 10px;
+}
+
+.actions button {
+  margin-right: 5px;
+}
+
+.actions .delete {
+  background: #f44336;
+}
+
+.actions .delete:hover {
+  background: #d32f2f;
+}
+
+/* 🔔 MENSAJES */
+#mensaje {
+  margin: 10px auto;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  width: 60%;
+  display: none;
+}
+
+.success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.error {
+  background: #f8d7da;
+  color: #721c24;
+}
